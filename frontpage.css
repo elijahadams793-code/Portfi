@@ -1,0 +1,18 @@
+.ZWP {
+    border-style: solid; 
+    border-color: goldenrod;
+    color: honeydew;
+    background-color: black;
+    padding: 10px;
+    border-radius: 15px;
+    margin-right: 400px;
+    margin-left: 400px;
+    text-decoration-style: solid;
+    text-align: center;
+}
+
+.button DTC {
+    border-style: double;
+    border-radius: 30px;
+    background-color: aqua;
+}

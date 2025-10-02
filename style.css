@@ -1,0 +1,69 @@
+.button {
+    border-radius: 50px;
+    background-color: rgba(24, 158, 211, 0.842);
+    margin-left: 40px;
+    border: 1px solid;
+    padding: 13px;
+    border-color: blanchedalmond;
+    box-shadow: 3px 3px 4px rgb(51, 49, 49);
+    font-size: large;
+    color: cornsilk;
+    margin-bottom: -300px;
+    text-decoration: none;
+}
+
+.img {
+    width: 300px;
+    height: 300px; 
+    margin-top: 100px; 
+    margin-bottom: 100px; 
+    margin-left: 800px; 
+    border-radius: 120px; 
+    border: 0.9px solid;
+    box-shadow: 4px 6px 1px dimgray;
+}
+
+.FB {
+    border-radius: 50px;
+    color: blue;
+    padding: 9px;
+    font-size: larger;
+}
+
+.sec1{
+    text-decoration: none;
+    background-image: linear-gradient(grey, dimgrey);
+    margin-top: 20px;
+    padding: 30px;
+
+}
+
+.button3 {
+    color: whitesmoke;
+    background-color: rgb(13, 22, 31);
+    border: 00.5px solid whitesmoke;
+    margin-bottom: 40px;
+    margin-left: 40px;
+    padding: 15px;
+    border-radius: 40px;
+    font-size: larger;
+    box-shadow: 3px 4px 1px black;
+    text-decoration: none;
+}
+
+.whatsapp {
+    color: white;
+    background-color: lime;
+    border-radius: 50px;
+    padding: 9px;
+    font-size: larger;
+}
+
+.instagram {
+    background-image: linear-gradient(orange, pink, purple, darkorange, violet, red);
+    border-radius: 50px;
+    padding: 9px;
+    font-size: larger;
+    color: white;
+    width: fit-content;
+}
